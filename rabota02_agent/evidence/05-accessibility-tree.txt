@@ -1,0 +1,7 @@
+- list:
+  - listitem:
+    - checkbox "Toggle Todo"
+    - text: Task Alpha
+  - listitem:
+    - checkbox "Toggle Todo"
+    - text: Task Beta

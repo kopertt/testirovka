@@ -1,0 +1,93 @@
+{
+  "site": "https://demo.playwright.dev/todomvc/",
+  "browser": "Chromium 151.0.7922.34",
+  "playwright": "1.62.1",
+  "node": "v24.22.3",
+  "timestamp": "2026-12-03T22:54:58.294Z",
+  "results": [
+    {
+      "id": "TC-01",
+      "name": "Открытие пустого списка",
+      "expected": "Форма доступна, список пуст",
+      "actual": "Видно поле What needs to be done?, строк задач нет.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-02",
+      "name": "Добавление двух задач",
+      "expected": "Две задачи показаны в порядке добавления, счётчик равен 2",
+      "actual": "Task Alpha и Task Beta отображаются по порядку, показано 2 items left.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-03",
+      "name": "Пустой ввод и строка из пробелов",
+      "expected": "Количество задач не меняется",
+      "actual": "Оба нажатия Enter оставили одну задачу и 1 item left.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-04",
+      "name": "Пробелы по краям названия",
+      "expected": "Пробелы удаляются, внутренний текст сохраняется",
+      "actual": "В списке отображается точное название Task Alpha без крайних пробелов.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-05",
+      "name": "Выполнение и возврат в активные",
+      "expected": "Флажок и счётчик меняются при двух переключениях",
+      "actual": "Флажок установлен и снят. Счётчик изменился с 1 на 0 и обратно на 1.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-06",
+      "name": "Фильтры Active, Completed и All",
+      "expected": "Фильтры показывают подходящее подмножество задач",
+      "actual": "Active показал Task Beta, Completed показал Task Alpha, All показал обе задачи.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-07",
+      "name": "Редактирование и Enter",
+      "expected": "Изменённое название сохраняется",
+      "actual": "После Enter в списке отображается Task Alpha revised.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-08",
+      "name": "Редактирование и Escape",
+      "expected": "Редактор закрывается и сохраняется исходное название",
+      "actual": "Редактор закрыт, черновик Draft title не сохранился.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-09",
+      "name": "Удаление выбранной задачи",
+      "expected": "Вторая задача остаётся, счётчик равен 1",
+      "actual": "После нажатия кнопки удаления Task Alpha исчезла, Task Beta осталась.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-10",
+      "name": "Очистка выполненных",
+      "expected": "Кнопка удаляет выполненные, активные остаются",
+      "actual": "Удалены Task Alpha и Task Gamma, осталась Task Beta. Кнопка скрылась.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-11",
+      "name": "Обновление страницы",
+      "expected": "Названия и состояние выполненной задачи сохраняются",
+      "actual": "После reload сохранены выполненная Task Alpha и активная Task Beta revised.",
+      "status": "passed"
+    },
+    {
+      "id": "TC-12",
+      "name": "Доступное имя флажка отдельной задачи",
+      "expected": "У флажка есть доступное имя, которое указывает на задачу",
+      "actual": "Флажки обеих задач имеют одинаковое доступное имя Toggle Todo. Дерево:\n- list:\n  - listitem:\n    - checkbox \"Toggle Todo\"\n    - text: Task Alpha\n  - listitem:\n    - checkbox \"Toggle Todo\"\n    - text: Task Beta\n\n0 !== 2\n",
+      "status": "failed"
+    }
+  ]
+}
