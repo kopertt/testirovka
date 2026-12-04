@@ -1,0 +1,91 @@
+TAP version 13
+# Subtest: Счётчик
+    # Subtest: показывает заголовок «Счётчик»
+    ok 1 - показывает заголовок «Счётчик»
+      ---
+      duration_ms: 26.772458
+      type: 'test'
+      ...
+    # Subtest: при открытии равен нулю
+    ok 2 - при открытии равен нулю
+      ---
+      duration_ms: 9.3455
+      type: 'test'
+      ...
+    # Subtest: после трёх плюсов равен трём
+    not ok 3 - после трёх плюсов равен трём
+      ---
+      duration_ms: 37.907208
+      type: 'test'
+      location: 'tests/counter.test.js:18:5'
+      failureType: 'testCodeFailure'
+      error: |-
+        Expected values to be strictly equal:
+
+        '6' !== '3'
+
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected: '3'
+      actual: '6'
+      operator: 'strictEqual'
+      stack: |-
+        TestContext.<anonymous> (file:tests/counter.test.js:22:14)
+        process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        async Test.run (node:internal/test_runner/test:1054:7)
+        async Suite.processPendingSubtests (node:internal/test_runner/test:744:7)
+      ...
+    # Subtest: после двух плюсов и минуса равен одному
+    not ok 4 - после двух плюсов и минуса равен одному
+      ---
+      duration_ms: 33.191959
+      type: 'test'
+      location: 'tests/counter.test.js:18:5'
+      failureType: 'testCodeFailure'
+      error: |-
+        Expected values to be strictly equal:
+
+        '3' !== '1'
+
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected: '1'
+      actual: '3'
+      operator: 'strictEqual'
+      stack: |-
+        TestContext.<anonymous> (file:tests/counter.test.js:22:14)
+        process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        async Test.run (node:internal/test_runner/test:1054:7)
+        async Suite.processPendingSubtests (node:internal/test_runner/test:744:7)
+      ...
+    # Subtest: после минуса при нуле остаётся нулём
+    ok 5 - после минуса при нуле остаётся нулём
+      ---
+      duration_ms: 14.549416
+      type: 'test'
+      ...
+    # Subtest: после сброса возвращается к нулю
+    ok 6 - после сброса возвращается к нулю
+      ---
+      duration_ms: 30.595542
+      type: 'test'
+      ...
+    1..6
+not ok 1 - Счётчик
+  ---
+  duration_ms: 297.421125
+  type: 'suite'
+  location: 'support/page-suite.js:6:3'
+  failureType: 'subtestsFailed'
+  error: '2 subtests failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..1
+# tests 6
+# suites 1
+# pass 4
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 352.532375

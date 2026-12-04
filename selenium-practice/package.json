@@ -1,0 +1,15 @@
+{
+  "name": "selenium-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node first-script.js",
+    "test:bonus-email": "node --test experiments/register-email.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "4.27.0"
+  }
+}

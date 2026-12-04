@@ -1,0 +1,51 @@
+TAP version 13
+# Subtest: Бонус: дефект проверки email
+    # Subtest: показывает ошибку для адреса из одного знака @
+    not ok 1 - показывает ошибку для адреса из одного знака @
+      ---
+      duration_ms: 122.16675
+      type: 'test'
+      location: 'experiments/register-email.js:7:3'
+      failureType: 'testCodeFailure'
+      error: |-
+        Expected values to be strictly deep-equal:
+        + actual - expected
+
+        + []
+        - [
+        -   'Некорректный email'
+        - ]
+
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected:
+        0: 'Некорректный email'
+      actual:
+      operator: 'deepStrictEqual'
+      stack: |-
+        TestContext.<anonymous> (file:///Users/kopertt/Documents/ChatGPT/%D1%88%D0%BE%D0%BD%D0%B8%D0%BD/selenium-practice/experiments/register-email.js:9:12)
+        process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        async Test.run (node:internal/test_runner/test:1054:7)
+        async Promise.all (index 0)
+        async Suite.run (node:internal/test_runner/test:1442:7)
+        async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+      ...
+    1..1
+not ok 1 - Бонус: дефект проверки email
+  ---
+  duration_ms: 274.475583
+  type: 'suite'
+  location: 'support/page-suite.js:6:3'
+  failureType: 'subtestsFailed'
+  error: '1 subtest failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..1
+# tests 1
+# suites 1
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 335.197125
