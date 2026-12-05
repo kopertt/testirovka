@@ -2,6 +2,8 @@
 
 Учебный проект по заданию из `Selenium_JS_zadania.docx`. Шесть локальных HTML-страниц открываются в Chrome через Selenium WebDriver. Тесты запускаются встроенным модулем `node:test` и проверяют результаты через `node:assert/strict`.
 
+[Скачать Word-отчёт](Отчёт_Selenium_JS.docx)
+
 ## Запуск
 
 Нужны Node.js 22 и Google Chrome. При первом запуске Selenium Manager подбирает драйвер.
